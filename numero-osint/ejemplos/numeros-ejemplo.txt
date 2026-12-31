@@ -1,0 +1,5 @@
+# Archivo de ejemplo para --batch (una línea por número o CSV con números)
+# Líneas vacías y comentarios como este se ignoran.
++34600111222
++14155552671
++5491123456789
